@@ -1,12 +1,12 @@
 metadata:
-  last_updated: '2026-10-23'
+  last_updated: '2026-11-30'
 papers:
   Yw3TVykAAAAJ:2osOgNQ5qMEC:
-    citations: 24
+    citations: 26
     title: Compilation Consistency Modulo Debug Information
     year: '2023'
   Yw3TVykAAAAJ:9yKSN-GCB0IC:
-    citations: 29
+    citations: 30
     title: 'SnR: constraint-based type inference for incomplete Java code snippets'
     year: '2022'
   Yw3TVykAAAAJ:IjCSPb-OGe4C:
@@ -26,7 +26,7 @@ papers:
     title: Precise and Scalable Constraint-Based Type Inference for Incomplete Java Code Snippets in the Age of Large Language Models
     year: '2025'
   Yw3TVykAAAAJ:d1gkVwhDpl0C:
-    citations: 30
+    citations: 32
     title: 'Bash in the Wild: Language Usage, Code Smells, and Bugs'
     year: '2023'
   Yw3TVykAAAAJ:eQOLeE2rZwMC:
@@ -38,6 +38,6 @@ papers:
     title: Revisiting the Evaluation of Deep Learning-Based Compiler Testing
     year: '2023'
   Yw3TVykAAAAJ:zYLM7Y9cAGgC:
-    citations: 34
+    citations: 38
     title: 'LPR: Large Language Models-Aided Program Reduction'
     year: '2024'
