@@ -159,7 +159,7 @@ snowballstemmer==3.1.1
     # via sphinx
 sortedcontainers==2.4.0
     # via trio
-soupsieve==3.0.3
+soupsieve==4.0
     # via beautifulsoup4
 sphinx==9.1.1
     # via
@@ -183,7 +183,7 @@ sphinxcontrib-serializinghtml==2.0.0
     # via sphinx
 tinycss2==1.5.1
     # via bleach
-tornado==6.5.10
+tornado==6.6.1
     # via jupyter-client
 traitlets==5.16.1
     # via
